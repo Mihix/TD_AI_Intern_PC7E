@@ -1,0 +1,14 @@
+[
+    {
+        "id": "W2",
+        "problem": "end endpoint is not connected to another wall"
+    },
+    {
+        "id": "W3",
+        "problem": "start endpoint is not connected to another wall"
+    },
+    {
+        "id": "D2",
+        "problem": "References nonexistent or invalid wall: W99"
+    }
+]

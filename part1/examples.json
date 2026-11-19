@@ -1,0 +1,82 @@
+[
+  {
+    "listing": {
+      "id": "E1",
+      "title": "2BR apartment for rent - Wellawatte",
+      "text": "2 bedrooms, 2 bathrooms, 1,100 sq ft, fully furnished, sea view, Rs. 150,000 per month"
+    },
+    "answer": {
+      "id": "E1",
+      "listing_type": "apartment",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "floor_area_m2": 102.2,
+      "furnished": "yes",
+      "view": "sea"
+    }
+  },
+  {
+    "listing": {
+      "id": "E2",
+      "title": "Room for rent - Malabe",
+      "text": "11 x 13 ft room with attached bathroom, unfurnished, close to main road. Rs. 22,000/month"
+    },
+    "answer": {
+      "id": "E2",
+      "listing_type": "room",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "floor_area_m2": 13.3,
+      "furnished": "no",
+      "view": null
+    }
+  },
+  {
+    "listing": {
+      "id": "E3",
+      "title": "House for sale in Gampaha",
+      "text": "3 bedroom house, 2 bathrooms, call for details"
+    },
+    "answer": {
+      "id": "E3",
+      "listing_type": "house",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "floor_area_m2": null,
+      "furnished": null,
+      "view": null
+    }
+  },
+  {
+    "listing": {
+      "id": "E4",
+      "title": "Modern apartment - Colombo 7",
+      "text": "1 bed | 1 bath | 65 sqm | semi furnished | city view"
+    },
+    "answer": {
+      "id": "E4",
+      "listing_type": "apartment",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "floor_area_m2": 65.0,
+      "furnished": "partly",
+      "view": "city"
+    }
+  },
+  {
+    "listing": {
+      "id": "E5",
+      "title": "Deluxe Double Room - Palm Bay Hotel, Bentota",
+      "text": "Garden view, AC, attached bath, LKR 22,000 per night"
+    },
+    "answer": {
+      "id": "E5",
+      "listing_type": "room",
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "floor_area_m2": null,
+      "furnished": null,
+      "view": "garden"
+    }
+  }
+]

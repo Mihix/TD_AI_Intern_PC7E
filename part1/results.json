@@ -1,0 +1,290 @@
+[
+  {
+    "id": "L01",
+    "listing_type": "apartment",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "floor_area_m2": 108.7,
+    "furnished": "no",
+    "view": "sea"
+  },
+  {
+    "id": "L02",
+    "listing_type": "house",
+    "bedrooms": 5,
+    "bathrooms": 3,
+    "floor_area_m2": 136.0,
+    "furnished": "yes",
+    "view": "sea"
+  },
+  {
+    "id": "L03",
+    "listing_type": "apartment",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "floor_area_m2": 125.4,
+    "furnished": null,
+    "view": "city"
+  },
+  {
+    "id": "L04",
+    "listing_type": "apartment",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "floor_area_m2": 134.0,
+    "furnished": "no",
+    "view": "mountain"
+  },
+  {
+    "id": "L05",
+    "listing_type": "house",
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "floor_area_m2": 306.6,
+    "furnished": "no",
+    "view": "mountain"
+  },
+  {
+    "id": "L06",
+    "listing_type": "apartment",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "floor_area_m2": null,
+    "furnished": null,
+    "view": "mountain"
+  },
+  {
+    "id": "L09",
+    "listing_type": "apartment",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "floor_area_m2": 125.4,
+    "furnished": "yes",
+    "view": "mountain"
+  },
+  {
+    "id": "L10",
+    "listing_type": "apartment",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "floor_area_m2": 124.5,
+    "furnished": null,
+    "view": "sea"
+  },
+  {
+    "id": "L11",
+    "listing_type": "apartment",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "floor_area_m2": 53.0,
+    "furnished": "yes",
+    "view": "city"
+  },
+  {
+    "id": "L12",
+    "listing_type": "room",
+    "bedrooms": 1,
+    "bathrooms": null,
+    "floor_area_m2": 11.1,
+    "furnished": null,
+    "view": "city"
+  },
+  {
+    "id": "L14",
+    "listing_type": "house",
+    "bedrooms": 1,
+    "bathrooms": 2,
+    "floor_area_m2": null,
+    "furnished": null,
+    "view": "mountain"
+  },
+  {
+    "id": "L15",
+    "listing_type": "apartment",
+    "bedrooms": 2,
+    "bathrooms": 3,
+    "floor_area_m2": null,
+    "furnished": null,
+    "view": "lake"
+  },
+  {
+    "id": "L17",
+    "listing_type": "room",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "floor_area_m2": 15.7,
+    "furnished": null,
+    "view": "lake"
+  },
+  {
+    "id": "L18",
+    "listing_type": "apartment",
+    "bedrooms": 1,
+    "bathrooms": 2,
+    "floor_area_m2": 162.0,
+    "furnished": "yes",
+    "view": "garden"
+  },
+  {
+    "id": "L19",
+    "listing_type": "house",
+    "bedrooms": 3,
+    "bathrooms": 1,
+    "floor_area_m2": 241.5,
+    "furnished": null,
+    "view": "sea"
+  },
+  {
+    "id": "L21",
+    "listing_type": "house",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "floor_area_m2": 134.7,
+    "furnished": "partly",
+    "view": "city"
+  },
+  {
+    "id": "L23",
+    "listing_type": "apartment",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "floor_area_m2": 102.2,
+    "furnished": "yes",
+    "view": "lake"
+  },
+  {
+    "id": "L24",
+    "listing_type": "house",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "floor_area_m2": 250.8,
+    "furnished": "partly",
+    "view": "sea"
+  },
+  {
+    "id": "L25",
+    "listing_type": "apartment",
+    "bedrooms": 2,
+    "bathrooms": null,
+    "floor_area_m2": 126.0,
+    "furnished": "no",
+    "view": "lake"
+  },
+  {
+    "id": "L26",
+    "listing_type": "house",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "floor_area_m2": null,
+    "furnished": null,
+    "view": "garden"
+  },
+  {
+    "id": "L27",
+    "listing_type": "house",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "floor_area_m2": null,
+    "furnished": null,
+    "view": "lake"
+  },
+  {
+    "id": "L28",
+    "listing_type": "house",
+    "bedrooms": 5,
+    "bathrooms": 3,
+    "floor_area_m2": 218.3,
+    "furnished": "partly",
+    "view": "city"
+  },
+  {
+    "id": "L29",
+    "listing_type": "apartment",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "floor_area_m2": 63.2,
+    "furnished": null,
+    "view": "garden"
+  },
+  {
+    "id": "L32",
+    "listing_type": "house",
+    "bedrooms": 5,
+    "bathrooms": 2,
+    "floor_area_m2": null,
+    "furnished": "yes",
+    "view": "city"
+  },
+  {
+    "id": "L33",
+    "listing_type": "room",
+    "bedrooms": 1,
+    "bathrooms": null,
+    "floor_area_m2": null,
+    "furnished": "no",
+    "view": "city"
+  },
+  {
+    "id": "L34",
+    "listing_type": "house",
+    "bedrooms": 5,
+    "bathrooms": null,
+    "floor_area_m2": null,
+    "furnished": "yes",
+    "view": "mountain"
+  },
+  {
+    "id": "L35",
+    "listing_type": "house",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "floor_area_m2": null,
+    "furnished": null,
+    "view": "garden"
+  },
+  {
+    "id": "L36",
+    "listing_type": "room",
+    "bedrooms": 1,
+    "bathrooms": null,
+    "floor_area_m2": null,
+    "furnished": "yes",
+    "view": "sea"
+  },
+  {
+    "id": "L37",
+    "listing_type": "house",
+    "bedrooms": 5,
+    "bathrooms": 2,
+    "floor_area_m2": 162.6,
+    "furnished": "yes",
+    "view": "lake"
+  },
+  {
+    "id": "L38",
+    "listing_type": "house",
+    "bedrooms": 5,
+    "bathrooms": 3,
+    "floor_area_m2": 240.0,
+    "furnished": "partly",
+    "view": "sea"
+  },
+  {
+    "id": "L39",
+    "listing_type": "apartment",
+    "bedrooms": 2,
+    "bathrooms": 3,
+    "floor_area_m2": 127.0,
+    "furnished": null,
+    "view": "city"
+  },
+  {
+    "id": "L40",
+    "listing_type": "apartment",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "floor_area_m2": 59.5,
+    "furnished": "yes",
+    "view": "mountain"
+  }
+]
